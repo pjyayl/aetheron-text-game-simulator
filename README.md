@@ -31,6 +31,12 @@
 <p align="center"><img src="screenshots/opening.webp" alt="开局：选择出身" width="100%"></p>
 <p align="center"><sub>开局 · 九种出身、十五个种族，可一键随机身世</sub></p>
 
+<p align="center"><img src="screenshots/story.webp" alt="游戏进行中：叙事、检定与行动选项" width="100%"></p>
+<p align="center"><sub>每一回合 · 场景、日期与天气、正文、留意到的细节、带成功率的选项，以及想写什么就写什么的输入框</sub></p>
+
+<p align="center"><img src="screenshots/map-travel.webp" alt="七冠大陆地图与行程规划" width="100%"></p>
+<p align="center"><sub>地图与行程规划 · 地形 / 政治 / 危机 / 足迹四种视角，省界与势力边界，御空、海船、骑乘、马车、步行五种走法与耗时花费</sub></p>
+
 <table>
   <tr>
     <td width="50%"><img src="screenshots/scene-forge-heart-city.webp" alt="熔心城"></td>
@@ -43,9 +49,6 @@
 </table>
 
 <p align="center"><sub>每一处地点都有自己的场景、天气、口音与风俗</sub></p>
-
-<p align="center"><img src="screenshots/map.webp" alt="七冠大陆地图" width="72%"></p>
-<p align="center"><sub>帝国十八省、矮人城邦铁路、地下暗河与海路，省界与势力边界按缩放分层</sub></p>
 
 ---
 
