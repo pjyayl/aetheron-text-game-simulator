@@ -1,10 +1,20 @@
-# 埃瑟隆诸界 · 七冠大陆 —— AI 文字游戏模拟器
+<p align="center"><img src="screenshots/hero.webp" alt="埃瑟隆诸界 · 七冠大陆 — AI 文字游戏模拟器" width="100%"></p>
 
-**Aetheron Simulator** · 文字冒险 RPG · Windows 桌面单机 · 中文（英文界面在补） · [English below ↓](#english)
+<h1 align="center">埃瑟隆诸界 · 七冠大陆</h1>
+
+<p align="center">
+  <b>AI 文字游戏模拟器</b> · 文字冒险 RPG · Windows 桌面单机 · 中文（英文界面在补）
+</p>
+
+<p align="center">
+  <code>v0.2.0</code> &nbsp;·&nbsp; 开发中，仅限试玩 &nbsp;·&nbsp; 不接 AI 也能玩通 &nbsp;·&nbsp; 闭源，仅提供安装包
+</p>
+
+---
 
 > ## ⚠️ 开发中，仅限试玩
 >
-> 这是一个**还在开发中的试玩版（v0.2.0）**，先放出安装包请大家试玩、提意见。请把它当作「早期预览」而不是成品：
+> 这是**还在开发中的试玩版**，先放出安装包请大家试玩、提意见。请把它当作「早期预览」而不是成品：
 >
 > - 存档格式会随版本变化，**旧存档不保证能在新版本打开**；
 > - 英文界面和部分事件文本还没完成，切成英文会看到中英混排，这是已知情况；
@@ -16,40 +26,52 @@
 
 ---
 
+## 截图
+
+<p align="center"><img src="screenshots/opening.webp" alt="开局：选择出身" width="100%"></p>
+<p align="center"><sub>开局 · 九种出身、十五个种族，可一键随机身世</sub></p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/scene-forge-heart-city.webp" alt="熔心城"></td>
+    <td width="50%"><img src="screenshots/scene-frost-iron-pass.webp" alt="霜铁关"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/scene-white-tower.webp" alt="白塔"></td>
+    <td width="50%"><img src="screenshots/scene-golden-crown-city.webp" alt="金冠城"></td>
+  </tr>
+</table>
+
+<p align="center"><sub>每一处地点都有自己的场景、天气、口音与风俗</sub></p>
+
+<p align="center"><img src="screenshots/map.webp" alt="七冠大陆地图" width="72%"></p>
+<p align="center"><sub>帝国十八省、矮人城邦铁路、地下暗河与海路，省界与势力边界按缩放分层</sub></p>
+
+---
+
 ## 这是什么
 
 一款西幻题材的文字冒险 / 文字模拟游戏：**规则由代码决定，文字由 AI 来写，而 AI 可以不接。**
 
-- 世界设定、势力、人物、伏笔、地图都是手写的：348 节正典设定、254 名正典人物、48 个势力、120 多处城镇与部族。
+- 世界、势力、人物、伏笔、地图都是手写的：348 节正典设定、254 名正典人物、48 个势力、120 多处城镇与部族。
 - 检定、伤势、金钱、好感、危机时钟、剧情推进、宿敌记仇、传承，全部由确定性引擎结算。**任何一段文字都改不了已经掷出的结果。**
 - 接上 AI 之后，模型只做一件事：把引擎已经定下的结果写成小说。写出与设定或状态矛盾的内容会被打回重写，两次不过就退回内置模板。
 - **不接 AI 也能从头玩到尾**，剧情由内置模板拼写，照样有检定、有事件、有结局。
 
 一句话：它不是「陪你和 AI 聊天」，而是「有一个真正会算账的世界，AI 负责把它讲得好看」。
 
-## 目前能玩到什么（v0.2.0）
+## 能玩到什么（v0.2.0）
 
-**开局**
-- 9 种出身（帝国边境兵、教会学徒、白塔学者、半龙裔、隐世家族、自立门派、浪人……），15 个种族，可一键随机身世
-- 三档叙事节奏：安歇者 / 说书人 / 狂想者，决定遇事频率与危险程度
-- 混沌值 1–9、天气与季节、2–3 个性格特质、一条誓言
-
-**每一回合**
-- 2d6 三档检定，红检 / 白检，选项直接标注成功率，连败有保底
-- 现成选项 + **直接写你想做的事**（引擎先理解意图，再按处境定难度）
-- 以「问：」开头可以向神谕提问，按可能性与混沌给出六种答案
-- 变化卡片、人物页、编年史、告示板、集市与行囊
-
-**中期与长线**
-- 契约与传闻、同伴与羁绊、宿敌（会记仇，被打败可能逃走，过些年再回来）
-- 势力好感度、势力战争与议和、随机案件（指认错了就成悬案）
-- 野心进度轨：写「推翻…」「垄断…」「统一…」会开一条十格轨道，世界会反扑
-- 自建势力：开宗立派、招人、开据点、管公库，每季结算收入与欠饷
-- 剧情弧、编年史、传承：主角走到尽头后可以传人接着玩，继承印记与先人的旧事
-
-**地图**
-- 帝国十八省、矮人城邦铁路、地下暗河、海路，120 多处地点
-- 省界、势力边界、比例尺、四种出行方式与行程估算
+| | |
+|---|---|
+| **开局** | 9 种出身、15 个种族、一键随机身世；三档叙事节奏（安歇者 / 说书人 / 狂想者）；混沌值 1–9、天气与季节、2–3 个性格特质、一条誓言 |
+| **每一回合** | 2d6 三档检定，红检 / 白检，选项直接标成功率，连败有保底；现成选项之外可直接写你想做的事，引擎先理解意图再定难度 |
+| **神谕** | 以「问：」开头提问，按可能性与混沌给出六种答案；掷出对子时还会牵出一件事 |
+| **长线** | 契约与传闻、同伴与羁绊、会记仇的宿敌、势力好感与战争、随机案件（指认错了就成悬案） |
+| **野心** | 写「推翻…」「垄断…」「统一…」开一条十格轨道，世界会反扑；成事可得据点与名望 |
+| **自建势力** | 开宗立派、招人、开据点、管公库，每季结算收入与欠饷，凝聚力散了就散伙 |
+| **传承** | 主角走到尽头后可以传人接着玩，继承印记、家风与先人的旧事 |
+| **地图** | 帝国十八省、矮人城邦铁路、地下暗河、海路；省界、势力边界、比例尺、行程估算 |
 
 ## 已知不足（先说在前面）
 
@@ -65,8 +87,8 @@
 
 | 文件 | 适合谁 | 说明 |
 |---|---|---|
-| `Aetheron Simulator-0.2.0-portable.exe` | **第一次试玩，推荐这个** | 免安装，双击直接进游戏；删掉这个文件就等于卸载干净 |
-| `Aetheron Simulator-0.2.0-setup.exe` | 想放开始菜单 / 桌面图标的 | 安装版，可以选安装目录，带卸载程序 |
+| `Aetheron.Simulator-0.2.0-portable.exe` | **第一次试玩，推荐这个** | 免安装，双击直接进游戏；删掉这个文件就等于卸载干净 |
+| `Aetheron.Simulator-0.2.0-setup.exe` | 想放开始菜单 / 桌面图标的 | 安装版，可以选安装目录，带卸载程序 |
 
 **系统要求**：Windows 10 / 11，64 位。首次启动约需几秒（要拉起本地引擎）。
 
@@ -163,6 +185,7 @@ A western-fantasy text RPG where **the rules are code and the prose is the AI's 
 - 9 origins, 15 races, one-click random character generation; three narration tempos (calm / storyteller / wild); chaos level, weather, seasons, personality traits, an oath.
 - 2d6 checks with red/white variants, success odds shown on every option, bad-luck protection.
 - Curated options **plus free-text actions** — the engine parses your intent, then sets difficulty from the situation.
+- An oracle: ask a question and it answers in six gradations, sometimes pulling an event in with it.
 - Contracts, rumours, companions and bonds, nemeses who hold grudges and come back years later, faction standing and wars, random cases (name the wrong suspect and it goes cold).
 - Ambition tracks ("overthrow…", "monopolise…", "unify…"), founding your own house with treasury and seasonal upkeep, story arcs, chronicles, and generational succession.
 - 120+ locations across 18 imperial provinces, dwarven rail, underground rivers and sea routes, with borders, faction control and zoom layers.
@@ -180,8 +203,8 @@ See [Releases](../../releases). Two files:
 
 | File | Notes |
 |---|---|
-| `Aetheron Simulator-0.2.0-portable.exe` | **Recommended.** No installation; delete the file to remove it |
-| `Aetheron Simulator-0.2.0-setup.exe` | Installer with Start-menu and desktop shortcuts, custom install path |
+| `Aetheron.Simulator-0.2.0-portable.exe` | **Recommended.** No installation; delete the file to remove it |
+| `Aetheron.Simulator-0.2.0-setup.exe` | Installer with Start-menu and desktop shortcuts, custom install path |
 
 Windows 10 / 11, 64-bit. First launch takes a few seconds while the local engine starts.
 
