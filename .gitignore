@@ -1,0 +1,19 @@
+# 本目录只允许发布用文件进入版本库，任何源码都不许提交。
+# 规则：先忽略全部，再逐个放行。
+/*
+!/.gitignore
+!/README.md
+!/EULA.txt
+!/CHANGELOG.md
+!/THIRD_PARTY_NOTICES.md
+!/screenshots/
+
+# 兜底：万一有人把项目目录拷进来
+*.py
+*.ts
+*.tsx
+*.pyc
+__pycache__/
+node_modules/
+build/
+release/
