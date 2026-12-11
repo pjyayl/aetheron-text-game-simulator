@@ -1,6 +1,6 @@
 # 埃瑟隆诸界 · 七冠大陆 —— AI 文字冒险模拟游戏
 
-**Aetheron Simulator** · Windows 桌面单机 · 中文（英文界面在补）
+**Aetheron Simulator** · Windows 桌面单机 · 中文（英文界面在补） · [English below ↓](#english)
 
 > ## ⚠️ 开发中，仅限试玩
 >
@@ -131,3 +131,74 @@
 - 请不要反编译、解包（`app.asar`、设定库都在里面）、提取素材，也不要转载安装包或做衍生版。
 
 第三方开源组件许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+---
+
+# English
+
+**Aetheron: The Seven Crowns** — an AI-assisted text adventure RPG for Windows. Single-player, playable fully offline. UI is Chinese; the English UI is about 80% done.
+
+> ### ⚠️ Work in progress — playtest build only
+>
+> v0.2.0 is an early preview, released so people can try it and tell me what breaks or feels wrong.
+>
+> - Save files may not survive version changes.
+> - The English UI and some event text are unfinished; switching to English will show mixed Chinese/English. That is expected.
+> - Balance, event rates and prose are still being tuned.
+> - **This repository ships installers only — no source code.**
+>
+> Bug reports and gameplay feedback are very welcome in Issues, and I read every one. This is a spare-time project, so I can't promise quick fixes — thank you for your patience.
+
+## What it is
+
+A western-fantasy text RPG where **the rules are code and the prose is the AI's job — and the AI is optional.**
+
+- The world, factions, characters, foreshadowing and map are hand-written: 348 lore sections, 254 canon characters, 48 factions, 120+ towns and clans.
+- Checks, wounds, money, standing, crisis clocks, plot arcs, nemeses and lineage are all resolved by a deterministic engine. **No text can change an outcome that has already been rolled.**
+- With an LLM connected, the model does one thing: write up what the engine has decided. Prose that contradicts the lore or the game state is sent back for a rewrite; after two failed attempts the built-in templates take over.
+- **Without any AI, the game is fully playable start to finish** — checks, events, endings included.
+
+## Playable in v0.2.0
+
+- 9 origins, 15 races, one-click random character generation; three narration tempos (calm / storyteller / wild); chaos level, weather, seasons, personality traits, an oath.
+- 2d6 checks with red/white variants, success odds shown on every option, bad-luck protection.
+- Curated options **plus free-text actions** — the engine parses your intent, then sets difficulty from the situation.
+- Contracts, rumours, companions and bonds, nemeses who hold grudges and come back years later, faction standing and wars, random cases (name the wrong suspect and it goes cold).
+- Ambition tracks ("overthrow…", "monopolise…", "unify…"), founding your own house with treasury and seasonal upkeep, story arcs, chronicles, and generational succession.
+- 120+ locations across 18 imperial provinces, dwarven rail, underground rivers and sea routes, with borders, faction control and zoom layers.
+
+## Known gaps
+
+- English UI ~80% complete; some right-hand panels and map labels are still Chinese, and some engine-generated text has no English template yet.
+- Weather and a few minor events are keyword-driven and occasionally read off-key.
+- Reward, nemesis-escalation and wage numbers are first-pass values and will change with feedback.
+- No cloud saves, no auto-update — grab the new installer manually.
+
+## Download
+
+See [Releases](../../releases). Two files:
+
+| File | Notes |
+|---|---|
+| `Aetheron Simulator-0.2.0-portable.exe` | **Recommended.** No installation; delete the file to remove it |
+| `Aetheron Simulator-0.2.0-setup.exe` | Installer with Start-menu and desktop shortcuts, custom install path |
+
+Windows 10 / 11, 64-bit. First launch takes a few seconds while the local engine starts.
+
+**On first run Windows SmartScreen will warn you** — the build is unsigned, not malicious. Click "More info" → "Run anyway".
+
+## Saves, mods, data
+
+Everything lives in `%APPDATA%\aetheron-simulator`: `saves\` (five rotating backups, automatic restore if the main save is unreadable), `llm_config.local.json`, `mods\`, `map_pins.json`. Delete the folder for a clean reset. Saves can be exported/imported as zip from inside the game.
+
+## AI is optional
+
+Settings → Narration. Choose a preset (DeepSeek / Qwen / OpenAI / OpenRouter / Ollama / LM Studio / llama.cpp) or enter any OpenAI-compatible endpoint. **API costs are billed by your provider directly; the game never proxies or reports them.** Your key is stored locally in plain text. Local models cost nothing and never touch the network.
+
+## Feedback
+
+Open an Issue with the version, what you were doing, what you expected and what happened — a screenshot or save file helps a lot. Source code, the lore database text and commercial licensing are not available; this is a closed-source playtest.
+
+## License
+
+Closed-source free playtest, all rights reserved. See [EULA.txt](EULA.txt) (Chinese; the short version: personal non-commercial play only, no reverse-engineering or unpacking, no redistributing the installer or publishing derivatives). Third-party notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
