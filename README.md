@@ -1,6 +1,6 @@
-# 埃瑟隆诸界 · 七冠大陆 —— AI 文字冒险模拟游戏
+# 埃瑟隆诸界 · 七冠大陆 —— AI 文字游戏模拟器
 
-**Aetheron Simulator** · Windows 桌面单机 · 中文（英文界面在补） · [English below ↓](#english)
+**Aetheron Simulator** · 文字冒险 RPG · Windows 桌面单机 · 中文（英文界面在补） · [English below ↓](#english)
 
 > ## ⚠️ 开发中，仅限试玩
 >
