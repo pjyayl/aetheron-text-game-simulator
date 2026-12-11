@@ -2,7 +2,7 @@
   <a href="README.md">中文</a> &nbsp;|&nbsp; <b>English</b>
 </p>
 
-<p align="center"><img src="screenshots/hero.webp" alt="Aetheron: The Seven Crowns — an AI-assisted text adventure" width="100%"></p>
+<p align="center"><img src="screenshots/hero.en.webp" alt="Aetheron: The Seven Crowns — an AI-assisted text adventure" width="100%"></p>
 
 <h1 align="center">Aetheron: The Seven Crowns</h1>
 
